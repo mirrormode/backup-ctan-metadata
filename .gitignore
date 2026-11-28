@@ -14,5 +14,5 @@ __pycache__/
 .venv/
 
 # more
-temp/
+temp*/
 *.json

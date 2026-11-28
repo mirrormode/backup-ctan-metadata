@@ -1,0 +1,41 @@
+name: Sync CTAN Packages
+
+on:
+  # push:
+  #   branches:
+  #     - main
+  workflow_dispatch:
+  schedule:
+    - cron: "30 15 * * 3"
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    env:
+      COUNT: ${{ var.COUNT || 100 }}
+      DATA: packages
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Download packages
+        run: |
+          pip install requests
+          python src/download.py -i "$DATA.jsonl" -o "$DATA" -c 15 --limit "$COUNT" --refresh 
+
+      - name: Git auto commit
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
+          commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          commit_message: Automated update
+          file_pattern: "${{ env.DATA }}/*.jsonl"

@@ -11,13 +11,9 @@ on:
 jobs:
   process:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     permissions:
       contents: write
-
-    env:
-      DATA: packages
-      TEMP: temp
 
     steps:
       - uses: actions/checkout@v7
