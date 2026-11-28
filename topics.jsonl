@@ -1,0 +1,610 @@
+{"key":"abbrev","details":"macros for defining abbreviations in documents"}
+{"key":"abstract","details":"typeset abstracts of documents"}
+{"key":"accessible","details":"accessibility support"}
+{"key":"acrobat","details":"relies on availability of Adobe Acrobat, etc."}
+{"key":"acronym","details":"define and use acronyms"}
+{"key":"addr-list","details":"lists of addresses, for a personal directory (or the like)"}
+{"key":"adobe-distiller","details":"convert PostScript to PDF using Adobe Distiller"}
+{"key":"advert","details":"small advertisements, fly sheets, etc."}
+{"key":"albanian","details":"support for typesetting Albanian"}
+{"key":"alignment","details":"tables, tab structures, etc"}
+{"key":"alignment-supp","details":"ancillary code for tables, tab structures, etc"}
+{"key":"amharic","details":"support for typesetting Amharic"}
+{"key":"amusements","details":"jokes, distractions, tongue-in-cheek packages, and other entertainment material"}
+{"key":"android","details":"usable under Android"}
+{"key":"apa","details":"typesetting according to the rules of the American Psychological Association"}
+{"key":"appendix","details":"typesetting and using appendices"}
+{"key":"arabic","details":"documentation in and support for typesetting Arabic"}
+{"key":"arch-tree","details":"root directory of a (sub-)tree of the archive"}
+{"key":"archival","details":"creating archival copies, or copies for distribution"}
+{"key":"arithmetic","details":"perform and typeset arithmetic problems"}
+{"key":"armenian","details":"support for typesetting Armenian"}
+{"key":"article-like","details":"LaTeX article classes and their developments"}
+{"key":"assamese","details":"support for typesetting Assamese"}
+{"key":"astrology","details":"fonts and typesetting for astrologers"}
+{"key":"astronomy","details":"astronomy articles, astronomical charts"}
+{"key":"automata","details":"finite-state machines, automata, labelled graphs, etc."}
+{"key":"azerbaijani","details":"support for typesetting Azerbaijani"}
+{"key":"background","details":"decorate/confuse text by adding a background"}
+{"key":"bahasa-indonesia+malaysia","details":"support for typesetting Bahasa Indonesia/Malaysia"}
+{"key":"barcode","details":"barcodes and other machine-readable tags"}
+{"key":"basque","details":"support for typesetting Basque"}
+{"key":"belarusian","details":"support for typesetting Belarusian"}
+{"key":"bengali","details":"support for typesetting Bengali"}
+{"key":"bib-use","details":"place non-bibliography material in the bibliography"}
+{"key":"biblatex","details":"BibLaTeX bibliography support"}
+{"key":"biblio","details":"bibliography processor"}
+{"key":"biblio-supp","details":"support for manually-written bibliographies"}
+{"key":"bibtex-annote","details":"BibTeX annotation styles"}
+{"key":"bibtex-doc","details":"documentation of BibTeX, etc., on their own"}
+{"key":"bibtex-gen","details":"derive BibTeX data from resources other than BibTeX libraries"}
+{"key":"bibtex-lib","details":"collection of BibTeX citations"}
+{"key":"bibtex-multi","details":"multiple BibTeX bibliographies in a document"}
+{"key":"bibtex-supp","details":"BibTeX citation support"}
+{"key":"bibtex-util","details":"utilities for managing BibTeX files"}
+{"key":"bidi","details":"support bidirectional typesettting"}
+{"key":"biology","details":"typeset biological data"}
+{"key":"biomedical","details":"support for documents in biomedical research"}
+{"key":"blank-page","details":"control of blank pages in a document"}
+{"key":"book-ex","details":"copies of examples from a published book"}
+{"key":"book-pub","details":"preparing a book for publication"}
+{"key":"book-src","details":"source of a published book"}
+{"key":"bosnian","details":"support for typesetting in Bosnian"}
+{"key":"botany","details":"typeset botanical data"}
+{"key":"box-breaking","details":"breaking boxes over a page boundary, etc"}
+{"key":"box-manip","details":"manipulating boxes"}
+{"key":"boxing","details":"creating boxes"}
+{"key":"breton","details":"support for typesetting in Breton"}
+{"key":"bugfix","details":"correct a problem, ahead of the “proper” fix"}
+{"key":"bulgarian","details":"support for typesetting and documentation in Bulgarian"}
+{"key":"bundle","details":"pack files up for distribution or archiving"}
+{"key":"burmese","details":"support for typesetting Burmese"}
+{"key":"bus-study","details":"typeset material for Business Studies"}
+{"key":"calculation","details":"perform calculations within TeX"}
+{"key":"calendar","details":"typeset calendars, diaries, planning charts, etc."}
+{"key":"callback","details":"call external code and process the result"}
+{"key":"caption","details":"typesetting captions"}
+{"key":"card-flash","details":"typesetting ‘flash’ cards for teaching and learning"}
+{"key":"card-gen","details":"cards for miscellaneous purposes"}
+{"key":"cartography","details":"map production and geographical data usage"}
+{"key":"catalan","details":"documentation in and support for typesetting Catalan"}
+{"key":"catalogue","details":"typeset catalogue data"}
+{"key":"cgi-latex","details":"support for LaTeX(-alike) on the web, or feeding into other applications"}
+{"key":"chemistry","details":"chemistry document support"}
+{"key":"cherokee","details":"support for typesetting Cherokee"}
+{"key":"chess","details":"chess game"}
+{"key":"chinese","details":"support for typesetting Chinese languages"}
+{"key":"chinese-doc","details":"documentation in Chinese languages"}
+{"key":"chords","details":"chord notations, as for song books"}
+{"key":"chunks","details":"extract chunks of a document for separate processing"}
+{"key":"churchslavonic","details":"support for typesetting Church Slavonic"}
+{"key":"cite-foot","details":"citations in footnotes"}
+{"key":"cite-supp","details":"citation support"}
+{"key":"class","details":"alternative LaTeX class(es)"}
+{"key":"class-ext","details":"export features from a class for use elsewhere"}
+{"key":"class-supp","details":"support for class (and package) development"}
+{"key":"code-layout","details":"improve the appearance of LaTeX code"}
+{"key":"collection","details":"a collection of packages"}
+{"key":"colour","details":"typesetting in colour"}
+{"key":"comp-mgmt","details":"control TeX’s behaviour during compilation"}
+{"key":"comp-net","details":"typeset computer network concepts"}
+{"key":"comp-sci","details":"typeset computer-science related material"}
+{"key":"comp-supp","details":"support for preparing documents"}
+{"key":"comp-theory","details":"typeset theoretical computer science material"}
+{"key":"compact-print","details":"compact output, typically multiple pages/sheet"}
+{"key":"compilation","details":"the document compilation process"}
+{"key":"cond-comp","details":"conditional typesetting"}
+{"key":"confproc","details":"typesetting conference proceedings"}
+{"key":"context","details":"macros of, or for use with, ConTeXt"}
+{"key":"context-doc","details":"documentation of ConTeXt"}
+{"key":"cooking","details":"typesetting cooking recipes, etc"}
+{"key":"coptic","details":"support for typesetting coptic"}
+{"key":"counter-mgmt","details":"management of counters"}
+{"key":"course-material","details":"course material"}
+{"key":"covers","details":"typeset badges, covers or labels for things (or people)"}
+{"key":"crit-ed","details":"typeset scholarly editions of texts"}
+{"key":"croatian","details":"support for typesetting Croatian"}
+{"key":"crystallography","details":"typeset material to do with crystallography"}
+{"key":"csv-support","details":"read, process and convert CSV data"}
+{"key":"ctan","details":"support for work with the CTAN archive"}
+{"key":"cv","details":"curriculum vitae/Resumé"}
+{"key":"cvt-html","details":"generate HTML from TeX-ish sources"}
+{"key":"cvt-other","details":"convert TeX-ish sources to some other markup (than HTML)"}
+{"key":"cwpuzzle","details":"crossword puzzle"}
+{"key":"cyrillic","details":"support languages written using Cyrillic alphabets"}
+{"key":"czech","details":"support for typesetting Czech"}
+{"key":"czech-doc","details":"documentation in Czech"}
+{"key":"danish","details":"support for typesetting, or documentation in Danish"}
+{"key":"data-disp","details":"visualisation of data sets"}
+{"key":"data-import","details":"importing data into documents"}
+{"key":"data-manip","details":"manipulate data within TeX"}
+{"key":"data-prep","details":"prepare data for use within TeX"}
+{"key":"data-sel","details":"select data from sets in the TeX file"}
+{"key":"date-time","details":"manipulate dates and/or times"}
+{"key":"db-access","details":"access database for document contents"}
+{"key":"debug-supp","details":"support for package or document debugging"}
+{"key":"decoration","details":"highlighting typeset material, fancy frames, watermarks, etc."}
+{"key":"defer-stuff","details":"saving things for later use"}
+{"key":"demo-code","details":"code that serves as examples of TeX programming"}
+{"key":"diagram","details":"diagrams"}
+{"key":"diagram-block","details":"block diagrams"}
+{"key":"diagram-circ","details":"circuit diagrams"}
+{"key":"diagram-comm","details":"commutative diagrams"}
+{"key":"diagram-ctrl","details":"control diagrams"}
+{"key":"diagram-flow","details":"flow (and similar) diagrams, including Nassi-Shneiderman"}
+{"key":"diagram-lab","details":"schematic details of laboratory work"}
+{"key":"diagram-maths","details":"diagrams used in mathematics"}
+{"key":"diagram-tmg","details":"timing diagrams"}
+{"key":"dictionary","details":"macros that support preparation of dictionaries, lexicons, etc"}
+{"key":"dissertation","details":"typesetting dissertations, theses, etc."}
+{"key":"distribution","details":"components (or support) of TeX distribution"}
+{"key":"doc-debug","details":"tools, etc., for “debugging” documents"}
+{"key":"doc-errata","details":"lists of errata in published books"}
+{"key":"doc-gen","details":"generate a document by collating other text"}
+{"key":"doc-mgmt","details":"support for keeping track of document development"}
+{"key":"doc-style","details":"LaTeX 2.09 document style"}
+{"key":"doc-supp","details":"macros and tools for preparing documentation"}
+{"key":"doc-templ","details":"template to guide document development"}
+{"key":"doc-tool","details":"document development tools"}
+{"key":"docu-pkg","details":"documentation of another package"}
+{"key":"documentation","details":"‘stand-alone’ documentation"}
+{"key":"drama-script","details":"typeset scripts for plays, etc."}
+{"key":"dummy-gen","details":"dummy text generator for tests and examples"}
+{"key":"dutch","details":"support for typesetting Dutch"}
+{"key":"dutch-doc","details":"documentation in Dutch"}
+{"key":"dvi-bit","details":"generate graphic bitmaps from DVI files"}
+{"key":"dvi-pdf","details":"convert DVI files to PDF"}
+{"key":"dvi-prev","details":"preview DVI files"}
+{"key":"dvi-print","details":"convert DVI files for (direct) printing, etc."}
+{"key":"dvi-proc","details":"DVI processor"}
+{"key":"dvi-struc","details":"create and/or process text representation of a DVI file"}
+{"key":"dvi-text","details":"DVI output to plain text"}
+{"key":"dvips-special","details":"use dvips \\special commands"}
+{"key":"ebook","details":"support for preparing e-books"}
+{"key":"editor","details":"editor designed (or adapted) for use with (La)TeX"}
+{"key":"editor-extn","details":"plug-ins for editors, for better (La)TeX and Meta* support"}
+{"key":"editorial","details":"editor’s marks, highlights, etc."}
+{"key":"editorial-consistency","details":"ensure consistency of usage"}
+{"key":"electronic","details":"support of electronic design"}
+{"key":"emphasis","details":"emphasising text"}
+{"key":"emulation","details":"code to emulate “other things”"}
+{"key":"enc-juggle","details":"conversion between encodings"}
+{"key":"endnote","details":"notes typeset at end document"}
+{"key":"engine","details":"TeX (or TeX-alike) typesetting engine"}
+{"key":"engineering","details":"typesetting associated with engineering of whatever sort"}
+{"key":"english","details":"typesetting specific to English"}
+{"key":"env-query","details":"examine the TeX programming environment"}
+{"key":"epigram","details":"short quotation typically associated with the start of a chapter"}
+{"key":"error-supp","details":"control of LaTeX error messages"}
+{"key":"esperanto","details":"support for typesetting Esperanto"}
+{"key":"essay","details":"course work essays, assignments, etc."}
+{"key":"estonian","details":"support for typesetting Estonian"}
+{"key":"etex","details":"requires e-TeX"}
+{"key":"exam","details":"exams, quizzes, etc."}
+{"key":"exec-foreign","details":"execute ‘other types’ of language"}
+{"key":"exercise","details":"exercises, problems for solution, etc."}
+{"key":"experimental","details":"offer of a facility that may never make its way to production use"}
+{"key":"ext-code","details":"run an external program from within a document"}
+{"key":"ext-svc","details":"link to a service not on CTAN"}
+{"key":"fake-glyph","details":"provide a glyph by construction, rather than from a font"}
+{"key":"faq","details":"frequently asked questions, with answers"}
+{"key":"file-card","details":"typeset cards for business, filing, etc."}
+{"key":"file-control","details":"manipulation of TeX macro file i/o"}
+{"key":"file-mgmt","details":"TeX-related-file management"}
+{"key":"finnish","details":"support for typesetting Finnish"}
+{"key":"finnish-doc","details":"documentation written in Finnish"}
+{"key":"fit-to-size","details":"set up things to fit in a given space"}
+{"key":"float","details":"typesetting floats"}
+{"key":"font","details":"fonts themselves"}
+{"key":"font-absent","details":"support is for a font not available on CTAN"}
+{"key":"font-adhoc","details":"font distributed in an ad-hoc fashion"}
+{"key":"font-arabic","details":"fonts for typesetting arabic"}
+{"key":"font-archaic","details":"fonts reproducing archaic scripts or inscriptions"}
+{"key":"font-armenian","details":"fonts for typesetting armenian"}
+{"key":"font-bbd","details":"doublestroke (blackboard bold) fonts"}
+{"key":"font-body","details":"font designed for use as body font for Latin-based script documents"}
+{"key":"font-bookhand","details":"fonts of scripts used for manuscript books"}
+{"key":"font-calligraphic","details":"calligraphic (or handwriting) fonts"}
+{"key":"font-canadian-aboriginal","details":"fonts for Canadian Aboriginal"}
+{"key":"font-chess","details":"fonts for typesetting chess problems and diagrams"}
+{"key":"font-cjk","details":"fonts for far eastern languages (Chinese, Japanese and Korean)"}
+{"key":"font-cm","details":"font serving Computer Modern-style shapes"}
+{"key":"font-collection","details":"listing a set of related fonts"}
+{"key":"font-coptic","details":"fonts for coptic script"}
+{"key":"font-cvt","details":"convert a font to a form usable with TeX"}
+{"key":"font-cyrillic","details":"fonts for Cyrillic and related scripts"}
+{"key":"font-decor","details":"decorative or initial fonts"}
+{"key":"font-devel","details":"support for font development, testing and characterisation"}
+{"key":"font-display","details":"display-style font"}
+{"key":"font-doc","details":"documentation about choosing installing and using fonts"}
+{"key":"font-egyptian","details":"hieroglyph fonts"}
+{"key":"font-georgian","details":"fonts for typesetting georgian"}
+{"key":"font-gothic","details":"font for gothic or blackletter shapes"}
+{"key":"font-greek","details":"font for Greek (archaic, classical and modern)"}
+{"key":"font-hebrew","details":"font for Hebrew script"}
+{"key":"font-historical","details":"fonts for a script or language now obsolete"}
+{"key":"font-index","details":"lists of glyphs available from font(s)"}
+{"key":"font-indic","details":"fonts for languages of the Indian subcontinent"}
+{"key":"font-invented","details":"font for an ‘invented’ language or script"}
+{"key":"font-maths","details":"fonts for use in mathematics"}
+{"key":"font-medieval","details":"fonts for Medieval script"}
+{"key":"font-mf","details":"fonts distributed as Metafont source"}
+{"key":"font-mgmt","details":"management of fonts"}
+{"key":"font-mono","details":"monospaced font"}
+{"key":"font-multilingual","details":"font with adaptations to several languages"}
+{"key":"font-music","details":"fonts of music symbols"}
+{"key":"font-nonroman","details":"fonts for “other” non-Roman scripts"}
+{"key":"font-novelty","details":"fonts designed more for fun than for actual use"}
+{"key":"font-ornmnt","details":"fonts of typographic ornaments"}
+{"key":"font-otf","details":"font in OpenType format"}
+{"key":"font-proc","details":"process fonts for use with TeX (includes installation)"}
+{"key":"font-proportional","details":"variable-spaced font"}
+{"key":"font-rune","details":"fonts for runic inscriptions"}
+{"key":"font-sample","details":"samples of font usage"}
+{"key":"font-sans","details":"sans-serif font"}
+{"key":"font-sel","details":"font selection schemes"}
+{"key":"font-serif","details":"serif font"}
+{"key":"font-sfd","details":"FontForge font file"}
+{"key":"font-specialist","details":"fonts with specific small application areas"}
+{"key":"font-supp","details":"metrics, macro incantations and other font support"}
+{"key":"font-supp-maths","details":"metrics, macro incantations and other support for maths fonts"}
+{"key":"font-supp-misc","details":"metrics, macro incantations and other support for miscellaneous fonts (not on CTAN)"}
+{"key":"font-supp-symbol","details":"metrics, macro incantations and other support for symbol fonts"}
+{"key":"font-symbol","details":"fonts that provide collections of symbols"}
+{"key":"font-symbol-maths","details":"collections of mathematical symbols"}
+{"key":"font-t1enc","details":"font providing LaTeX T1 encoding support"}
+{"key":"font-thai","details":"font for typesetting Thai script"}
+{"key":"font-ttf","details":"font available in TrueType format"}
+{"key":"font-type1","details":"font available in Adobe Type 1 format"}
+{"key":"font-use","details":"font selection, mapping, etc."}
+{"key":"font-util","details":"manipulate or examine fonts"}
+{"key":"font-virtual","details":"virtual font(s) using existing fonts"}
+{"key":"fontenc","details":"support for font encodings"}
+{"key":"footnote","details":"footnote support"}
+{"key":"foreign-import","details":"import files in a non-TeX (or different TeX) format"}
+{"key":"form-fillin","details":"design forms for information collection"}
+{"key":"formal-spec","details":"typeset formal specification languages"}
+{"key":"format","details":"macros to build a format"}
+{"key":"format-cvt","details":"convert one format of file to another"}
+{"key":"french","details":"support for typesetting French"}
+{"key":"french-doc","details":"documentation in French"}
+{"key":"frivolous","details":"TeX code as a source of humour"}
+{"key":"games","details":"process game diagrams, gamebooks, and other amusements"}
+{"key":"gantt","details":"real-time scheduling Gantt charts"}
+{"key":"gen-paper","details":"paper (simply) for communication, not necessarily for publication"}
+{"key":"genchart","details":"drawing bar- or pie-charts"}
+{"key":"genealogy","details":"typesetting genealogical information"}
+{"key":"gentex","details":"generate (La)TeX from other sorts of sources"}
+{"key":"geometry","details":"change geometry of page layout"}
+{"key":"geometry-adj","details":"temporarily adjust page layout"}
+{"key":"georgian","details":"support for typesetting Georgian"}
+{"key":"german","details":"support for typesetting German"}
+{"key":"german-doc","details":"documentation in German"}
+{"key":"glossary","details":"glossary and nomenclature support"}
+{"key":"go","details":"go game"}
+{"key":"graphics","details":"graphics (support packages)"}
+{"key":"graphics-3d","details":"graphics with 3-dimensional output"}
+{"key":"graphics-curve","details":"draw (parametric) curves"}
+{"key":"graphics-doc","details":"documentation of techniques for using graphics"}
+{"key":"graphics-drv","details":"‘driver’ for output from graphics ‘kernel’ packages"}
+{"key":"graphics-editor","details":"graphics editor whose output is good for TeX"}
+{"key":"graphics-engn","details":"graphics generator whose output is good for use with TeX"}
+{"key":"graphics-epspdf","details":"converting graphics files from MetaPost output or (E)PS to embeddable PDF"}
+{"key":"graphics-fill-tile","details":"graphics filling or tiling an area"}
+{"key":"graphics-import","details":"convert a foreign graphics format for use with TeX"}
+{"key":"graphics-in-tex","details":"graphics produced by one of the *TeX engines"}
+{"key":"graphics-incl","details":"include external graphics"}
+{"key":"graphics-inline","details":"graphics inline for external processing"}
+{"key":"graphics-manip","details":"manipulate graphics and/or related text"}
+{"key":"graphics-motion","details":"motion graphics"}
+{"key":"graphics-mpost","details":"graphics generated using MetaPost"}
+{"key":"graphics-plot","details":"plot data"}
+{"key":"graphics-plotfn","details":"plot a representation of a function"}
+{"key":"graphics-prep","details":"prepare graphics for use with *TeX"}
+{"key":"graphics-subpic","details":"generate parts of pictures"}
+{"key":"graphics-supp","details":"support for other packages or for drivers"}
+{"key":"graphics-symb","details":"create symbols, rather than select from a font"}
+{"key":"graphics-text","details":"text within graphics (drawn or overlaid)"}
+{"key":"graphics-use","details":"graphics (typesetting actual pictures)"}
+{"key":"greek","details":"support for typesetting Greek"}
+{"key":"greek-doc","details":"documentation in Greek"}
+{"key":"headings","details":"chapter, section, etc., heading styles"}
+{"key":"hebrew","details":"documentation in and support for typesetting Hebrew"}
+{"key":"humanities","details":"support for studies in the humanities"}
+{"key":"hungarian","details":"support for typesetting Hungarian"}
+{"key":"hyper","details":"support for hypertext"}
+{"key":"hyph-gen","details":"support for generating or improving hyphenation tables"}
+{"key":"hyph-pseudo","details":"splitting without benefit of hyphenation"}
+{"key":"hyphenation","details":"macros or tables for hyphenation"}
+{"key":"icelandic","details":"support for typesetting the Icelandic language"}
+{"key":"ide","details":"integrated development environments"}
+{"key":"image-supp","details":"manipulating images for inclusion in documents"}
+{"key":"index","details":"index support"}
+{"key":"index-auth","details":"index of referenced authors"}
+{"key":"index-multi","details":"multiple indexes in a document"}
+{"key":"index-proc","details":"process and/or generate index material"}
+{"key":"indic","details":"support for languages of the Indian subcontinent"}
+{"key":"inputenc","details":"input encoding support for TeX engines"}
+{"key":"install-mgmt","details":"support for (La)TeX installations"}
+{"key":"interlingua","details":"support for typesetting interlingua"}
+{"key":"invoice","details":"typesetting and calculating invoices"}
+{"key":"io-mgmt","details":"manage TeX’s limited i/o streams"}
+{"key":"irish-gaelic","details":"support for typesetting the Irish (gaelic) language"}
+{"key":"italian","details":"support for typesetting Italian"}
+{"key":"italian-doc","details":"documentation in Italian"}
+{"key":"japanese","details":"support for typesetting Japanese"}
+{"key":"japanese-doc","details":"documentation in Japanese"}
+{"key":"journ-digest","details":"digests/partial information about journals"}
+{"key":"journ-extract","details":"selections of journals, etc."}
+{"key":"journ-personal","details":"personal journals, diaries, etc."}
+{"key":"journ-src","details":"sources and/or old copies of journals"}
+{"key":"journalpub","details":"typesetting journals, etc"}
+{"key":"kazakh","details":"support for typesetting Kazakh"}
+{"key":"keyval","details":"key-value argument systems"}
+{"key":"korean","details":"support for typesetting Korean"}
+{"key":"korean-doc","details":"documentation in Korean"}
+{"key":"kurdish","details":"support for typesetting Kurdish"}
+{"key":"kurmanji","details":"support for typesetting Kurmanji"}
+{"key":"label-ref","details":"label and reference systems"}
+{"key":"labels","details":"typeset sets of labels (for cutting out, etc.)"}
+{"key":"landscape","details":"print landscape orientation, manipulate landscape material"}
+{"key":"lang-invented","details":"support for typesetting invented language(s)"}
+{"key":"latex-devel","details":"LaTeX experimental developments ‘in the wild’"}
+{"key":"latex-qual","details":"encourage quality in LaTeX markup"}
+{"key":"latex209","details":"package only known to work with LaTeX 2.09"}
+{"key":"latex3","details":"work done for the project to upgrade LaTeX"}
+{"key":"latin","details":"support for typesetting Latin (ancient, medieval and ‘modern’)"}
+{"key":"latvian","details":"support for typesetting Latvian"}
+{"key":"layout","details":"layout of objects on the page"}
+{"key":"layout-page","details":"page trim marks and decorations"}
+{"key":"layout-show","details":"display details of page layout"}
+{"key":"layout-supp","details":"provide marks to assist in layout design"}
+{"key":"leaders","details":"typeset leaders, etc."}
+{"key":"legal","details":"typesetting legal documents or study material"}
+{"key":"letter","details":"typesetting letters, envelopes, faxes, etc"}
+{"key":"letterspace","details":"change space between characters"}
+{"key":"lettrine","details":"drop capitals and flow text around them"}
+{"key":"licence-mgmt","details":"manage application of licence information"}
+{"key":"line-nos","details":"number the typeset lines"}
+{"key":"line-patt","details":"patterning lines (dashes, etc)"}
+{"key":"line-space","details":"leading between lines of text"}
+{"key":"line-weight","details":"control the weight of rules, etc., in text"}
+{"key":"linguistic","details":"support for linguistics"}
+{"key":"list","details":"list: general"}
+{"key":"list-bull","details":"list: items bulleted"}
+{"key":"list-descr","details":"list: items described"}
+{"key":"list-enum","details":"list: items enumerated"}
+{"key":"list-supp","details":"list support"}
+{"key":"listing","details":"computer code listing"}
+{"key":"lithuanian","details":"support for typesetting Lithuanian"}
+{"key":"litprog","details":"literate programming"}
+{"key":"log-manip","details":"analyse or otherwise manipulate logs"}
+{"key":"logic","details":"typesetting logician’s discussions"}
+{"key":"logo","details":"symbols or drawings to specify an object, including icons"}
+{"key":"ltx-talk","details":"themes or extensions to the ltx-talk package"}
+{"key":"lua-supp","details":"support for using Lua code"}
+{"key":"luatex","details":"LuaTeX and packages that require it"}
+{"key":"luatex-doc","details":"documentation of LuaTeX and related packages"}
+{"key":"lyx","details":"adapted for use with lyx"}
+{"key":"macedonian","details":"documentation in, and support for typesetting Macedonian"}
+{"key":"macro-def","details":"alternative ways of defining macros"}
+{"key":"macro-demo","details":"print (La)TeX code verbatim alongside the rendered result"}
+{"key":"macro-gen","details":"macros that are independent of the (TeX) format in use"}
+{"key":"macro-iterate","details":"repeat TeX material"}
+{"key":"macro-sort","details":"sort data within TeX macros"}
+{"key":"macro-supp","details":"support for development of (La)TeX macros"}
+{"key":"magazine","details":"magazines, newspapers and other ephemeral publications"}
+{"key":"mail-list","details":"digests, etc., of mailing lists"}
+{"key":"mailing","details":"mail merge, etc"}
+{"key":"malagasy","details":"support for typesetting Malagasy"}
+{"key":"maltese","details":"support for typesetting Maltese"}
+{"key":"manju","details":"support for typesetting Manju"}
+{"key":"marathi","details":"support for typesetting Marathi"}
+{"key":"marginal","details":"marginal notes, etc."}
+{"key":"markup","details":"alternative markup scheme"}
+{"key":"mat-sci","details":"typeset matter relevant to Materials Science"}
+{"key":"maths","details":"support for typesetting mathematics"}
+{"key":"maths-doc","details":"documentation of typesetting mathematics"}
+{"key":"maths-symbol","details":"construction or application of mathematical symbols"}
+{"key":"maths-syseqn","details":"systems of equations"}
+{"key":"maths-tabvar","details":"mathematical tables of signs and variations"}
+{"key":"maths-theorem","details":"typeset mathematical theorems"}
+{"key":"matrix","details":"typeset matrices"}
+{"key":"measure","details":"measure and report details of a document"}
+{"key":"medical","details":"typesetting medical material"}
+{"key":"meeting-admin","details":"calls, agendas, minutes of meetings"}
+{"key":"memorandum","details":"typeset memorandum or other short note"}
+{"key":"messages","details":"manage messages to the user"}
+{"key":"metadata","details":"process document metadata"}
+{"key":"mf-doc","details":"documentation for Metafont users"}
+{"key":"micro-layout","details":"paragraph shapes, margin adjustments, etc."}
+{"key":"misc-conv","details":"miscellaneous conversions"}
+{"key":"misc-paper","details":"discussion/working paper (rather than journal paper)"}
+{"key":"misc-support","details":"miscellaneous support stuff"}
+{"key":"mobile","details":"support for mobile use"}
+{"key":"molbio","details":"support for typesetting molecular biology"}
+{"key":"mongolian","details":"support for typesetting Mongolian"}
+{"key":"mongolian-doc","details":"documentation in Mongolian"}
+{"key":"mp-doc","details":"documentation for MetaPost users"}
+{"key":"mp-supp","details":"support tools and macros for MetaPost programming"}
+{"key":"mp-use","details":"use, and support for use, of MetaPost"}
+{"key":"multicol","details":"more than one column on the page"}
+{"key":"multilingual","details":"support for more than one (natural) language"}
+{"key":"multilingual-addon","details":"extra language ‘drivers’ for existing multilingual packages"}
+{"key":"multimedia","details":"support for multimedia in documents"}
+{"key":"music","details":"typesetting music and related stuff"}
+{"key":"music-extinp","details":"external input sources for music"}
+{"key":"neuro","details":"typesetting neuroscience material"}
+{"key":"non-bibtex","details":"support for bibliographies created without using a biblio processor"}
+{"key":"norwegian","details":"support for typesetting Norwegian"}
+{"key":"notes","details":"general notes (not including endnotes or footnotes)"}
+{"key":"novelty","details":"packages with little obvious application"}
+{"key":"numbers","details":"formatting numbers, etc"}
+{"key":"obscurity","details":"simple rotation or substitution ciphers"}
+{"key":"obsolete","details":"package declared obsolete"}
+{"key":"occitan","details":"support for typesetting Occitan"}
+{"key":"off","details":"use of opentype font features"}
+{"key":"omega","details":"Omega and packages that use it"}
+{"key":"optics","details":"diagrams of optical systems"}
+{"key":"optimise","details":"optimise part of a TeX system"}
+{"key":"other-lang","details":"support for a language whose support is not otherwise catalogued"}
+{"key":"outline","details":"document outlining tools"}
+{"key":"package-devel","details":"support for package development"}
+{"key":"package-doc","details":"markup for documenting package sources"}
+{"key":"package-mgmt","details":"support for managing packages within documents"}
+{"key":"package-supp","details":"support for other packages"}
+{"key":"page-control","details":"select pages to be output, etc."}
+{"key":"page-hf","details":"page head- and foot-lines"}
+{"key":"page-nos","details":"control sequence and typesettting of page numbers"}
+{"key":"parallel","details":"parallel columns"}
+{"key":"paren-mgmt","details":"match and otherwise manage parentheses"}
+{"key":"parser","details":"parser application"}
+{"key":"parshape","details":"non-standard paragraph shapes"}
+{"key":"patent","details":"prepare a patent application"}
+{"key":"pdf-feat","details":"access PDF features"}
+{"key":"pdf-forms","details":"create pdf form fields, use form fields as an integral part of the package"}
+{"key":"pdf-view","details":"view, or control viewing of, PDF"}
+{"key":"pdfprocess","details":"process PDF files"}
+{"key":"persian","details":"support for typesetting Persian"}
+{"key":"persian-doc","details":"documentation in Persian"}
+{"key":"pgf-tikz","details":"package uses PGF-TikZ"}
+{"key":"philosophy","details":"support for typesetting philosophy"}
+{"key":"phonetic","details":"support for phonetic notation"}
+{"key":"physics","details":"support for typesetting physics documents"}
+{"key":"piedmontese","details":"support for typesetting Piedmontese"}
+{"key":"plain-ext","details":"extensions to Plain TeX for higher-level constructs"}
+{"key":"plain-text","details":"derive plain text from a TeX document"}
+{"key":"planning","details":"construct diagrams, etc., for planning"}
+{"key":"polish","details":"support for typesetting Polish"}
+{"key":"polish-doc","details":"documentation in Polish"}
+{"key":"portuguese","details":"support for typesetting Portuguese"}
+{"key":"portuguese-br","details":"support for typesetting Brazilian Portuguese"}
+{"key":"portuguese-doc","details":"documentation in Portuguese"}
+{"key":"poster","details":"typeset posters, etc."}
+{"key":"pre-release","details":"developing version of new software"}
+{"key":"preamble-admin","details":"construction of a LaTeX document preamble"}
+{"key":"prepress","details":"fine-tuning details of output, for printing"}
+{"key":"preprocessor","details":"preprocesses source before using TeX"}
+{"key":"presentation","details":"slides, beamers, handouts, etc."}
+{"key":"previewer","details":"application for viewing a typeset document on screen"}
+{"key":"print-app","details":"application for printing documents"}
+{"key":"probability","details":"typeset reports, etc., of probability"}
+{"key":"production","details":"support for production printing, etc"}
+{"key":"program-doc","details":"support for programming documentation"}
+{"key":"project-mgmt","details":"TeX-related project management"}
+{"key":"proof","details":"typeset proofs and proof diagrams"}
+{"key":"proposal","details":"typeset proposals to funding bodies, etc"}
+{"key":"protection","details":"manipulate the LaTeX ‘\\protect’ mechanism"}
+{"key":"ps-manip","details":"manipulate PostScript files"}
+{"key":"pseudocode","details":"typeset languages for expressing algorithms"}
+{"key":"pstricks","details":"package using PSTricks for graphical output"}
+{"key":"psychology","details":"support for typesetting texts relating to psychology"}
+{"key":"publicity","details":"press releases, etc"}
+{"key":"publisher","details":"prepare documents for a specific publisher"}
+{"key":"puzzle","details":"problems and puzzles, and their solutions"}
+{"key":"qrcode","details":"typeset quick response codes"}
+{"key":"quotation","details":"displayed text"}
+{"key":"quotation-imp","details":"import text from other documents"}
+{"key":"quotation-mgmt","details":"organisation of displayed text"}
+{"key":"quote-marks","details":"manage (possibly language dependent) quote marks"}
+{"key":"random","details":"generate and/or use pseudo-random numbers"}
+{"key":"record-keep","details":"formatting material that constitutes records"}
+{"key":"ref-latex","details":"LaTeX reference documents"}
+{"key":"report-like","details":"regularly-formatted reports"}
+{"key":"review-document","details":"document reviewing subjects relevant for TeX users"}
+{"key":"romanian","details":"support for typesetting Romanian"}
+{"key":"rotation","details":"rotate typeset objects on their page"}
+{"key":"rule","details":"produce rules within a document"}
+{"key":"russian","details":"support for typesetting Russian"}
+{"key":"russian-doc","details":"documentation in Russian"}
+{"key":"safety-notice","details":"risk and safety (etc.) notices"}
+{"key":"samin","details":"support for typesetting samin"}
+{"key":"sanskrit","details":"support for typesetting Sanskrit"}
+{"key":"scientific-docs","details":"support for writers of scientific documents"}
+{"key":"scottish","details":"support for typesetting Gaidhlig (Scottish Gaelic)"}
+{"key":"security","details":"document security measures"}
+{"key":"semproc","details":"typesetting seminar proceedings"}
+{"key":"serbian","details":"documentation in, and support for typesetting Serbian"}
+{"key":"shortcut","details":"shortcuts when typing"}
+{"key":"simplified","details":"simplified markup"}
+{"key":"slovak","details":"support for typesetting, and documentation in Slovak"}
+{"key":"slovenian","details":"support for typesetting, and documentation in Slovenian"}
+{"key":"somali","details":"support for typesetting Somali"}
+{"key":"sorbian","details":"support for typesetting Sorbian"}
+{"key":"spanish","details":"support for typesetting Spanish"}
+{"key":"spanish-doc","details":"documentation in Spanish"}
+{"key":"spec-alphabet","details":"specialised versions of alphabets"}
+{"key":"spell","details":"TeX-aware spelling checker"}
+{"key":"statistics","details":"typeset reports, diagrams, etc., of statistics"}
+{"key":"std-conform","details":"support conformance to standards"}
+{"key":"std-spec","details":"standards, or other normative documents, about TeX and friends"}
+{"key":"string","details":"text string searches and manipulation"}
+{"key":"struc-mkup","details":"structured markup"}
+{"key":"subdocs","details":"include complete documents in other documents"}
+{"key":"subfloat","details":"internal structure within a float"}
+{"key":"subsup-pos","details":"position sub- and superscripts (left and right sides)"}
+{"key":"sudoku","details":"sudoku game"}
+{"key":"swedish","details":"support for typesetting Swedish"}
+{"key":"swiss","details":"typesetting as done in Switzerland"}
+{"key":"symbol-supp","details":"manage symbols in a document"}
+{"key":"synt-hlt","details":"highlight syntax of computer code, etc."}
+{"key":"syntax","details":"syntax of computer science constructs"}
+{"key":"sys-supp","details":"os-level support facilities for TeX"}
+{"key":"table","details":"table typesetting"}
+{"key":"table-long","details":"typeset tables that may be too big for a page"}
+{"key":"table-rule","details":"rules within tables"}
+{"key":"tagged-pdf","details":"tagged PDF compatible"}
+{"key":"tagged-pdf-incompatible","details":"tagged PDF incompatible"}
+{"key":"tagged-pdf-partially","details":"tagged PDF partially compatible"}
+{"key":"tagged-pdf-unsupported","details":"tagged PDF unsupported"}
+{"key":"teaching","details":"support for teachers and teaching administrators"}
+{"key":"test-bed","details":"environment for testing (La)TeX code"}
+{"key":"test-dist","details":"proposed additions to other packages"}
+{"key":"text-flow","details":"flow text round an insertion in the paragraph"}
+{"key":"text-layout","details":"layout of text within paragraphs"}
+{"key":"text-manip","details":"manipulate strings (typically in token lists)"}
+{"key":"text-symbol","details":"symbols for use in text"}
+{"key":"thai","details":"support for typesetting, and documentation in Thai"}
+{"key":"theology","details":"typeset devotional texts and other material of interest to theologians"}
+{"key":"tibetan","details":"support for typesetting Tibetan"}
+{"key":"timetable","details":"schedules of operations, courses, etc."}
+{"key":"titlepage","details":"typesetting title pages for documents"}
+{"key":"toc-etc","details":"deal with Tables of Contents, and of other such things"}
+{"key":"translation","details":"translation of material from the archive, to another language"}
+{"key":"tree","details":"mechanisms for drawing trees"}
+{"key":"turkish","details":"documentation in, and support for typesetting Turkish"}
+{"key":"turkmen","details":"documentation in, and support for typesetting Turkmen"}
+{"key":"tut-cheat","details":"tutorial “cheat-sheet”"}
+{"key":"tut-latex","details":"tutorial material for LaTeX"}
+{"key":"tut-latex-prg","details":"tutorial material for LaTeX programming"}
+{"key":"tut-plaintex","details":"tutorial material for Plain TeX"}
+{"key":"tutorial","details":"tutorial material (general)"}
+{"key":"typeset-grid","details":"typeset, snapping lines of text to a grid"}
+{"key":"typeset-std","details":"typeset documents about standards, or the standards themselves"}
+{"key":"typeset-tool","details":"tools supporting or evaluating typesetting,"}
+{"key":"typesetting","details":"support for variations of typographic style"}
+{"key":"typo-archaic","details":"typography to match ancient practices"}
+{"key":"ukrainian","details":"documentation in, and support for typesetting Ukrainian"}
+{"key":"uml","details":"support for Universal Modelling Language diagrams"}
+{"key":"underline","details":"underlining/overlining text (including other decorations)"}
+{"key":"unicode","details":"Unicode, material supporting it, and packages requiring it"}
+{"key":"units","details":"uniform typesetting of units"}
+{"key":"urdu","details":"support for typesetting Urdu"}
+{"key":"use-lua","details":"package requires availability of lua"}
+{"key":"use-luatex","details":"package will use LuaTeX facilities if available"}
+{"key":"use-sample","details":"sample of use of macro collections, etc."}
+{"key":"use-xetex","details":"package will use XeTeX facilities if available"}
+{"key":"utf8-adapt","details":"adaptation of existing packages to UTF-8 input"}
+{"key":"verbatim","details":"verbatim typesetting, etc."}
+{"key":"verse","details":"typeset verse, etc."}
+{"key":"version-control","details":"version control details"}
+{"key":"vietnamese","details":"support for typesetting of Vietnamese"}
+{"key":"vietnamese-doc","details":"documentation in Vietnamese"}
+{"key":"view-app","details":"application for viewing documents"}
+{"key":"view-doc","details":"application for viewing documentation"}
+{"key":"visual-supp","details":"support for typesetting with low-vision readers in mind"}
+{"key":"watermark","details":"separate printing, under (or over) the page as a whole"}
+{"key":"welsh","details":"support for typesetting Welsh"}
+{"key":"word-count","details":"count the ‘words’ in a document"}
+{"key":"word-proc","details":"dealing with word processors"}
+{"key":"xetex","details":"XeTeX, material supporting it, and packages requiring it"}
