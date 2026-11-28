@@ -16,7 +16,7 @@ jobs:
       contents: write
 
     env:
-      COUNT: ${{ var.COUNT || 100 }}
+      COUNT: ${{ vars.COUNT || 100 }}
       DATA: packages
 
     steps:
