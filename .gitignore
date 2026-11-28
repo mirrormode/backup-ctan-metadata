@@ -3,3 +3,16 @@
 
 # Linux
 *~
+
+# python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+
+# more
+temp/
+*.json

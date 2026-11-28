@@ -1,0 +1,56 @@
+name: Sync CTAN Metadata
+
+on:
+  # push:
+  #   branches:
+  #     - main
+  workflow_dispatch:
+  schedule:
+    - cron: "30 15 * * 1"
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    env:
+      DATA: packages
+      TEMP: temp
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Download metadata
+        run: |
+          path="temp"
+          files=("packages" "authors" "topics" "licenses")
+          base="https://www.ctan.org/json/3.0"
+          mkdir -p $path
+
+          pushd $path
+          for name in "${files[@]}"; do
+            echo "download $name"
+            url="${base}/${name}"
+            file="${name}.json"
+            target="${name}.jsonl"
+            curl -fsSL --retry 2 "$url" -o $file
+            if [[ -s "$file" ]]; then
+              jq -c '.[]' "$file" > "$target"
+            fi
+            if [[ -s "${target}" ]]; then
+              mv "${target}" ../
+            fi
+            sleep 1
+          done
+          popd
+
+      - name: Git auto commit
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
+          commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          commit_message: Automated update
+          file_pattern: "*.jsonl"
