@@ -522,6 +522,7 @@
 {"key":"corsair","givenname":"Chris","von":"","familyname":"Corsair","junior":"","female":false,"died":false}
 {"key":"corsini","givenname":"Benoît","von":"","familyname":"Corsini","junior":"","female":false,"died":false}
 {"key":"cosell","givenname":"Bernie","von":"","familyname":"Cosell","junior":"","female":false,"died":false}
+{"key":"costa","givenname":"Bruno","von":"","familyname":"Costa","junior":"","female":false,"died":false}
 {"key":"costabel","givenname":"Martin","von":"","familyname":"Costabel","junior":"","female":false,"died":false}
 {"key":"cottrell","givenname":"Allin","von":"","familyname":"Cottrell","junior":"","female":false,"died":false}
 {"key":"coulon","givenname":"Jean-Pierre","von":"","familyname":"Coulon","junior":"","female":false,"died":false}
@@ -551,6 +552,7 @@
 {"key":"dahlmann","givenname":"Carsten Ace","von":"","familyname":"Dahlmann","junior":"","female":false,"died":false}
 {"key":"dalalyan","givenname":"Arnak","von":"","familyname":"Dalalyan","junior":"","female":false,"died":false}
 {"key":"dales","givenname":"Simon","von":"","familyname":"Dales","junior":"","female":false,"died":false}
+{"key":"dalpez","givenname":"Stefano","von":"","familyname":"Dalpez","junior":"","female":false,"died":false}
 {"key":"daly","givenname":"Patrick W.","von":"","familyname":"Daly","junior":"","female":false,"died":false}
 {"key":"dam","givenname":"Nico","von":"","familyname":"Dam","junior":"","female":false,"died":false}
 {"key":"damanafshan","givenname":"Vahid","von":"","familyname":"Damanafshan","junior":"","female":false,"died":false}
@@ -2287,6 +2289,7 @@
 {"key":"quanstrom","givenname":"Erik","von":"","familyname":"Quanstrom","junior":"","female":false,"died":false}
 {"key":"quantum-journal","givenname":"Quantum – the open journal for quantum science","von":"","familyname":"","junior":"","female":false,"died":false}
 {"key":"quaresma","givenname":"Pedro","von":"","familyname":"Quaresma","junior":"","female":false,"died":false}
+{"key":"queck","givenname":"Dirk","von":"","familyname":"Queck","junior":"","female":false,"died":false}
 {"key":"quentin","givenname":"Lars","von":"","familyname":"Quentin","junior":"","female":false,"died":false}
 {"key":"quigley","givenname":"Daniel","von":"","familyname":"Quigley","junior":"","female":false,"died":false}
 {"key":"quong","givenname":"Russell","von":"","familyname":"Quong","junior":"","female":false,"died":false}
@@ -2815,6 +2818,7 @@
 {"key":"superlede","died":false,"pseudonym":"Super Lede"}
 {"key":"surber","givenname":"Wesley","von":"","familyname":"Surber","junior":"","female":false,"died":false}
 {"key":"surmann","givenname":"Dirk","von":"","familyname":"Surmann","junior":"","female":false,"died":false}
+{"key":"svenson","givenname":"Jannik","von":"","familyname":"Svenson","junior":"","female":false,"died":false}
 {"key":"svensson","givenname":"Anders","von":"","familyname":"Svensson","junior":"","female":false,"died":false}
 {"key":"sverrisson","givenname":"Marteinn","von":"","familyname":"Sverrisson","junior":"","female":false,"died":false}
 {"key":"swamidass","givenname":"S Joshua","von":"","familyname":"Swamidass","junior":"","female":false,"died":false}
@@ -2861,6 +2865,7 @@
 {"key":"texlive","givenname":"The TeX Live Team","von":"","familyname":"","junior":"","female":false,"died":false}
 {"key":"texperimental","died":false,"pseudonym":"TeXpérimental"}
 {"key":"thakkar","givenname":"Ajit","von":"","familyname":"Thakkar","junior":"","female":false,"died":false}
+{"key":"thakkar-a","givenname":"Aalok","von":"","familyname":"Thakkar","junior":"","female":false,"died":false}
 {"key":"thanh","givenname":"Hàn Thế","von":"","familyname":"Thành","junior":"","female":false,"died":false}
 {"key":"thatcher","givenname":"Peter","von":"","familyname":"Thatcher","junior":"","female":false,"died":false}
 {"key":"theiling","givenname":"Henrik","von":"","familyname":"Theiling","junior":"","female":false,"died":false}
@@ -2888,6 +2893,7 @@
 {"key":"tilmann","givenname":"Frederik","von":"","familyname":"Tilmann","junior":"","female":false,"died":false}
 {"key":"tinnefeld","givenname":"Karsten","von":"","familyname":"Tinnefeld","junior":"","female":false,"died":false}
 {"key":"titz","givenname":"Thomas","von":"","familyname":"Titz","junior":"","female":false,"died":false}
+{"key":"tj-csccg","givenname":"TJ-CSCCG","von":"","familyname":"","junior":"","female":false,"died":false}
 {"key":"tkadlec","givenname":"Josef","von":"","familyname":"Tkadlec","junior":"","female":false,"died":false}
 {"key":"tnair","givenname":"Rishikesan","von":"","familyname":"T. Nair","junior":"","female":false,"died":false}
 {"key":"toal","givenname":"Graham","von":"","familyname":"Toal","junior":"","female":false,"died":false}

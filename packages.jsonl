@@ -109,7 +109,7 @@
 {"key":"afterpackage","name":"AfterPackage","caption":"Add commands to package after it’s loaded"}
 {"key":"afterpage","name":"afterpage","caption":"Execute command after the next page break"}
 {"key":"afthesis","name":"afthesis","caption":"Air Force Institute of Technology thesis class"}
-{"key":"aguplus","name":"aguplus","caption":"Styles for American Geophysical Union"}
+{"key":"aguplus","name":"AGU ++","caption":"Styles for American Geophysical Union"}
 {"key":"aiaa","name":"AIAA","caption":"Typeset AIAA conference papers"}
 {"key":"aichej","name":"AIChEJ","caption":"Bibliography style file for the AIChE Journal"}
 {"key":"aidisclose","name":"aidisclose","caption":"Generate disclosure statements and checklists for the use of generative AI"}
@@ -510,6 +510,7 @@
 {"key":"bdfchess","name":"bdfchess","caption":"Typeset correspondence chess games"}
 {"key":"beamer","name":"beamer","caption":"A LaTeX class for producing presentations and slides"}
 {"key":"beamer-fuberlin","name":"beamer-fuberlin","caption":"Beamer, using the style of FU Berlin"}
+{"key":"beamer-lzu","name":"beamer-lzu","caption":"A Beamer theme for Lanzhou University presentations"}
 {"key":"beamer-reveal","name":"BeamerReveal","caption":"Convert beamer slides to reveal.js HTML presentations"}
 {"key":"beamer-rl","name":"beamer-rl","caption":"Right to left presentation with beamer and babel"}
 {"key":"beamer-textbox-emph","name":"beamer-textbox-emph","caption":"Simple textbox environments for Beamer"}
@@ -827,6 +828,7 @@
 {"key":"book","name":"book","caption":"A class for typesetting books"}
 {"key":"book-examples","name":"book-examples","caption":"A collection of examples from published TeX-related books"}
 {"key":"book-of-common-prayer","name":"book-of-common-prayer","caption":"Typeset in the style of <i>Book of Common Prayer</i>"}
+{"key":"bookaspro","name":"bookaspro","caption":"Trim-and-bleed page geometry, proofing marks, and image composition for print-ready illustrated books"}
 {"key":"bookbangla","name":"BOOKbangla","caption":"Writing Bangla and Assamese books with memoir"}
 {"key":"bookcover","name":"bookcover","caption":"A class for book covers and dust jackets"}
 {"key":"bookdb","name":"bookdb","caption":"A BibTeX style file for cataloguing a home library"}
@@ -926,6 +928,7 @@
 {"key":"cabin","name":"cabin","caption":"A humanist Sans Serif font, with LaTeX support"}
 {"key":"cachepic","name":"cachepic","caption":"Convert document fragments into graphics"}
 {"key":"cacography","name":"cacography","caption":"Typeset in LaTeX, get back a phone photo of handwritten notes"}
+{"key":"cadcube","name":"cadcube","caption":"Modular CAD Orientation Cube for LaTeX"}
 {"key":"caesarcm","name":"CaesarCM","caption":"Hyphenation of inflected languages, using CM fonts"}
 {"key":"cahierprof","name":"cahierprof","caption":"Schedule and grade books for French teachers"}
 {"key":"cahyph","name":"cahyph","caption":"Hyphenation patterns for the Catalan language"}
@@ -1231,9 +1234,11 @@
 {"key":"codedescribe","name":"codedescribe","caption":"LaTeX code description and documentation"}
 {"key":"codedoc","name":"CodeDoc","caption":"LaTeX code and documentation in LaTeX-format file"}
 {"key":"codehigh","name":"codehigh","caption":"Highlight code and demos with l3regex and LPeg"}
+{"key":"codehighlight","name":"CodeHighlight","caption":"Syntax highlighting of verbatim content"}
 {"key":"codemwe","name":"code-MWE","caption":"Typeset code with a result box and generate MWE files"}
 {"key":"codepage","name":"codepage","caption":"Support for variant code pages"}
 {"key":"codesection","name":"codesection","caption":"Provides an environment that may be conditionally included"}
+{"key":"codeverbatim","name":"CodeVerbatim","caption":"A flexible verbatim environment"}
 {"key":"codicefiscaleitaliano","name":"codicefiscaleitaliano","caption":"Test the consistency of the Italian personal Fiscal Code"}
 {"key":"coelacanth","name":"coelacanth","caption":"LaTeX support for the Coelacanth font family"}
 {"key":"coffeestains","name":"Coffee Stains","caption":"Add coffee stains to documents"}
@@ -1706,7 +1711,7 @@
 {"key":"doclicense","name":"doclicense","caption":"Support for putting documents under a license"}
 {"key":"docmfp","name":"docmfp","caption":"Document non-LaTeX code"}
 {"key":"docmute","name":"docmute","caption":"Input files ignoring LaTeX preamble, etc"}
-{"key":"docref","name":"DocRef","caption":"Cross-references to labels in external LaTeX documentation"}
+{"key":"docref","name":"DocRef","caption":"Cross-references to labels and PDF bookmarks in external LaTeX documentation"}
 {"key":"docshots","name":"docshots","caption":"TeX samples next to their PDF snapshots"}
 {"key":"docstrip","name":"docstrip","caption":"Remove comments from file"}
 {"key":"docsurvey","name":"docsurvey","caption":"A survey of LaTeX documentation"}
@@ -3277,6 +3282,7 @@
 {"key":"knuth-local","name":"knuth-local","caption":"Knuth’s local information"}
 {"key":"knuth-pdf","name":"knuth-pdf","caption":"PDF collection of typeset C/WEB sources in TeX Live"}
 {"key":"koi8","name":"KOI-8","caption":"KOI-8 input support"}
+{"key":"kolam-tikz","name":"kolam-tikz","caption":"Coordinate-first TikZ grammar for pulli kolam"}
 {"key":"koma-moderncvclassic","name":"koma-moderncvclassic","caption":"Makes the style and command of moderncv (style classic) available\n       for KOMA-classes and thus compatible with BibLaTeX"}
 {"key":"koma-script","name":"KOMA-Script","caption":"A bundle of versatile classes and packages"}
 {"key":"koma-script-examples","name":"koma-script-examples","caption":"Examples from the KOMA-Script book"}
@@ -3902,6 +3908,7 @@
 {"key":"maple","name":"MAPLE","caption":"Styles and examples for the MAPLE newsletter"}
 {"key":"marathi","name":"marathi","caption":"Typeset Marathi language using XeLaTeX or LuaLaTeX"}
 {"key":"marcellus","name":"Marcellus","caption":"LaTeX support for the Marcellus font family"}
+{"key":"margazhi","name":"margazhi","caption":"Kolam letters drawn with TikZ, and the Margazhi fonts"}
 {"key":"margbib","name":"margbib","caption":"Display bibitem tags in the margins"}
 {"key":"marginal","name":"marginal","caption":"Extensions to \\marginpar handling"}
 {"key":"marginalia","name":"marginalia","caption":"Marginal content anywhere with automatic adjustment for LuaLaTeX"}
@@ -5905,6 +5912,7 @@
 {"key":"stex","name":"sTeX","caption":"An infrastructure for semantic preloading of LaTeX documents"}
 {"key":"stfloats","name":"stfloats","caption":"Commands to control the presentation of floats"}
 {"key":"stickstoo","name":"SticksToo","caption":"A reworking of STIX2"}
+{"key":"stickyflow","name":"stickyflow","caption":"Draw figures written in SFL with LuaLaTeX"}
 {"key":"stix","name":"STIX","caption":"OpenType Unicode maths fonts"}
 {"key":"stix2-otf","name":"stix2-otf","caption":"OpenType Unicode text and maths fonts"}
 {"key":"stix2-type1","name":"stix2-type1","caption":"Type1 versions of the STIX Two OpenType fonts"}
